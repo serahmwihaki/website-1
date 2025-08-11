@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Clubs & Activities | NORDA INSTITUTE</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <style>
+  body {
+  font-family: 'Segoe UI', sans-serif;
+  background: url('ce95f55d67c1b92d97e7197da7c448f5.jpg') no-repeat center center fixed;
+  background-size: cover;
+  background-color: #f0f2f5;
+  color: var(--text);
+}
+
+    :root {
+      --primary: #0ea5e9;
+      --accent: #2563eb;
+      --light: #f9fafb;
+      --text: #0f172a;
+      --nav-bg: #ffffff;
+      --icon-bg: #e0f2fe;
+      --card: #ffffff;
+      --hover: #e0f2fe;
+      --shadow: rgba(0, 0, 0, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav {
+      background: var(--nav-bg);
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      padding: 14px 0;
+      box-shadow: 0 2px 8px var(--shadow);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-bottom: 1px solid #e2e8f0;
+    }
+
+    nav a {
+      color: var(--primary);
+      text-decoration: none;
+      margin: 6px 12px;
+      font-weight: 600;
+      padding: 10px 16px;
+      border-radius: 8px;
+      transition: all 0.3s ease;
+    }
+
+    nav a:hover {
+      background: var(--primary);
+      color: #fff;
+      box-shadow: 0 2px 6px var(--shadow);
+    }
+
+    .floating-icons {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 50px;
+      height: 100vh;
+      background: var(--icon-bg);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding-top: 140px;
+      box-shadow: 2px 0 8px rgba(0, 0, 0, 0.1);
+      z-index: 1000;
+    }
+
+    .hamburger {
+      color: var(--primary);
+      font-size: 22px;
+      text-align: center;
+      padding: 14px 0;
+      background: #fff;
+      width: 100%;
+      cursor: pointer;
+      border-bottom: 1px solid #ddd;
+    }
+
+    .hamburger:hover {
+      background: var(--primary);
+      color: white;
+    }
+
+    .icon-buttons {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      width: 100%;
+    }
+
+    .icon-buttons a {
+      color: var(--accent);
+      text-align: center;
+      padding: 14px 0;
+      font-size: 18px;
+      transition: background 0.3s, color 0.3s;
+    }
+
+    .icon-buttons a:hover {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    .sidebar {
+      width: 220px;
+      background: var(--card);
+      position: fixed;
+      top: 140px;
+      left: -220px;
+      height: calc(100% - 140px);
+      overflow-y: auto;
+      transition: left 0.3s ease;
+      box-shadow: 2px 0 6px var(--shadow);
+      z-index: 999;
+    }
+
+    .sidebar.show {
+      left: 50px;
+    }
+
+    .sidebar-heading {
+      padding: 12px 16px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text);
+      background: #f0f4f8;
+      text-transform: uppercase;
+    }
+
+    .sidebar a {
+      display: flex;
+      align-items: center;
+      padding: 12px 16px;
+      font-size: 14px;
+      color: var(--text);
+      text-decoration: none;
+      border-bottom: 1px solid #eee;
+      transition: background 0.3s;
+    }
+
+    .sidebar a:hover {
+      background: var(--hover);
+    }
+
+    .sidebar a i {
+      width: 24px;
+      margin-right: 12px;
+      text-align: center;
+    }
+
+    #main-content {
+      margin: 0 auto;
+      padding: 60px 32px 40px;
+      max-width: 1000px;
+      transition: margin-left 0.3s ease;
+    }
+
+    .sidebar.show + #main-content {
+      margin-left: 270px;
+    }
+
+    .hero-section {
+      background: url('your-background.jpg') no-repeat center center;
+      background-size: cover;
+      padding: 80px 20px;
+      text-align: center;
+      color: white;
+      border-radius: 10px;
+      margin-bottom: 40px;
+    }
+
+    .hero-section h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+
+    .hero-section p {
+      font-size: 1.2rem;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    .clubs-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+    }
+
+    .club-card {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      overflow: hidden;
+      transition: transform 0.3s;
+    }
+
+    .club-card:hover {
+      transform: translateY(-4px);
+    }
+
+    .club-card img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+    }
+
+    .club-card-content {
+      padding: 16px;
+    }
+
+    .club-card h3 {
+      margin-bottom: 8px;
+      color: var(--text);
+    }
+
+    .club-card p {
+      font-size: 0.95rem;
+      color: #555;
+    }
+
+    @media (max-width: 768px) {
+      nav a {
+        margin: 6px;
+        padding: 6px 10px;
+      }
+      .sidebar.show + #main-content {
+        margin-left: 50px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Navigation -->
+  <nav>
+    <a href="homepage.php">Home</a>
+    <a href="admission.html">Admission</a>
+    <a href="programs.php">Programs</a>
+ <a href="report.html">Admin</a>
+    <a href="about us.html">About Us</a>
+    <a href="contact us.html">Contact Us</a>
+    <a href="logout.php">Logout</a>
+  </nav>
+
+  <!-- Floating Sidebar Icons -->
+  <div class="floating-icons">
+    <div class="hamburger" onclick="toggleSidebar()"><i class="fas fa-bars"></i></div>
+    <div class="icon-buttons">
+      <a href="#"><i class="fas fa-home"></i></a>
+      <a href="#"><i class="fas fa-chart-line"></i></a>
+      <a href="#"><i class="fas fa-tasks"></i></a>
+      <a href="#"><i class="fas fa-calendar-alt"></i></a>
+      <a href="#"><i class="fas fa-money-bill"></i></a>
+      <a href="#"><i class="fas fa-book-reader"></i></a>
+      <a href="#"><i class="fas fa-cog"></i></a>
+      <a href="#"><i class="fas fa-newspaper"></i></a>
+      <a href="#"><i class="fas fa-users"></i></a>
+      <a href="#"><i class="fas fa-user-graduate"></i></a>
+    </div>
+  </div>
+
+  <!-- Sidebar -->
+  <div class="sidebar" id="sidebar">
+    <div class="sidebar-heading">Academic</div>
+    <a href="dashboard.php"><i class="fas fa-home"></i> Dashboard</a>
+    <a href="grading.html"><i class="fas fa-chart-line"></i> Grading</a>
+    <div class="sidebar-heading">Utilities</div>
+    <a href="fee structure.html"><i class="fas fa-money-bill"></i> Fees</a>
+    <a href="resource.html"><i class="fas fa-book-reader"></i> Resources</a>
+    <a href="settings.html"><i class="fas fa-cog"></i> Settings</a>
+    <div class="sidebar-heading">Community</div>
+    <a href="news.html"><i class="fas fa-newspaper"></i> News</a>
+    <a href="clubs.html"><i class="fas fa-users"></i> Clubs</a>
+  </div>
+
+  <!-- Main Content -->
+  <div id="main-content">
+    <section class="hero-section">
+      <h1>Student Clubs & Activities</h1>
+      <p>Explore a variety of clubs that support your talents, leadership, and creativity across all disciplines.</p>
+    </section>
+
+    <div class="clubs-container">
+      <div class="club-card">
+        <img src="5d15d20df7433fb3d6c5ecab5b6cb6cb.jpg" alt="Debate Club">
+        <div class="club-card-content">
+          <h3>Debate Club</h3>
+          <p>Enhance your public speaking and critical thinking with weekly debates and competitions.</p>
+        </div>
+      </div>
+      <div class="club-card">
+        <img src="a9d4674172ffd512b1ba7eae9e2a0709.jpg" alt="Photography Club">
+        <div class="club-card-content">
+          <h3>Photography Club</h3>
+          <p>Capture campus life and build visual storytelling skills through field trips and workshops.</p>
+        </div>
+      </div>
+      <div class="club-card">
+        <img src="b8d82ab66c2135a34c64ef2e5aefc7b5.jpg" alt="STEM Club">
+        <div class="club-card-content">
+          <h3>STEM Club</h3>
+          <p>Collaborate on exciting robotics, engineering, and coding challenges. Open to all innovators.</p>
+        </div>
+      </div>
+      <div class="club-card">
+        <img src="b5d21c6c04419c0f710d3213a86c45c9.jpg" alt="Drama Society">
+        <div class="club-card-content">
+          <h3>Drama Society</h3>
+          <p>Take part in stage performances, writing, and acting for school events and festivals.</p>
+        </div>
+      </div>
+      <div class="club-card">
+        <img src="53e3b76e1716f966b0989820993b3fa0.jpg" alt="Volunteer Club">
+        <div class="club-card-content">
+          <h3>Outreach & Volunteer Club</h3>
+          <p>Join campaigns, mentorships, and charity events that make a difference in local communities.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function toggleSidebar() {
+      document.getElementById('sidebar').classList.toggle('show');
+    }
+  </script>
+
+</body>
+</html>

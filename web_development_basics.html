@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Web Development Basics</title>
+  <style>
+    body {
+      font-family: "Segoe UI", sans-serif;
+      background-color: #f4f6f9;
+      color: #333;
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 50px auto;
+      background: #fff;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.05);
+    }
+
+    h1, h2 {
+      color: #d9534f;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    code {
+      background-color: #f0f0f0;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-family: monospace;
+    }
+
+    pre {
+      background: #f8f8f8;
+      padding: 12px;
+      border-radius: 6px;
+      overflow-x: auto;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    .download-section {
+      background: #f5f5f5;
+      padding: 20px;
+      border-radius: 8px;
+      margin-top: 40px;
+      border-left: 4px solid #d9534f;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 20px;
+      background-color: #d9534f;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: bold;
+    }
+
+    .btn:hover {
+      background-color: #c9302c;
+    }
+
+    .section {
+      margin-bottom: 40px;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <h1>🌐 Web Development Basics</h1>
+
+  <div class="section">
+    <h2>1. What Is Web Development?</h2>
+    <p>Web development refers to building websites and web apps. It includes:</p>
+    <ul>
+      <li><strong>Frontend:</strong> What users see (HTML, CSS, JS)</li>
+      <li><strong>Backend:</strong> Server, database, logic (PHP, Node.js, Python)</li>
+      <li><strong>Full Stack:</strong> Both frontend and backend</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>2. HTML – Structure</h2>
+    <p>HTML defines the structure of web pages. It uses tags like:</p>
+    <pre><code>&lt;html&gt;
+  &lt;head&gt;&lt;title&gt;My Site&lt;/title&gt;&lt;/head&gt;
+  &lt;body&gt;
+    &lt;h1&gt;Welcome!&lt;/h1&gt;
+    &lt;p&gt;Hello World!&lt;/p&gt;
+  &lt;/body&gt;
+&lt;/html&gt;
+</code></pre>
+  </div>
+
+  <div class="section">
+    <h2>3. CSS – Styling</h2>
+    <p>CSS styles your HTML. Example:</p>
+    <pre><code>body {
+  background-color: #f9f9f9;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  color: #d9534f;
+}</code></pre>
+  </div>
+
+  <div class="section">
+    <h2>4. JavaScript – Interactivity</h2>
+    <p>JS adds dynamic features like buttons, animations, validations.</p>
+    <pre><code>document.getElementById("btn").onclick = function() {
+  alert("You clicked the button!");
+}</code></pre>
+  </div>
+
+  <div class="section">
+    <h2>5. PHP – Server-Side</h2>
+    <p>PHP runs on the server to handle logic, databases, and form processing.</p>
+    <pre><code>&lt;?php
+$name = "John";
+echo "Hello, $name!";
+?&gt;</code></pre>
+  </div>
+
+  <div class="section">
+    <h2>6. Databases – MySQL</h2>
+    <p>Databases store user data, products, content, etc.</p>
+    <pre><code>-- SQL to select a user
+SELECT * FROM users WHERE email = 'test@example.com';
+</code></pre>
+  </div>
+
+  <div class="section">
+    <h2>7. Tools & Technologies</h2>
+    <ul>
+      <li><strong>VS Code:</strong> Text editor</li>
+      <li><strong>Git:</strong> Version control</li>
+      <li><strong>Chrome DevTools:</strong> Inspect/debug websites</li>
+      <li><strong>XAMPP:</strong> Local PHP server</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>8. Git & GitHub</h2>
+    <p>Version control lets you track changes. Example commands:</p>
+    <pre><code>git init
+git add .
+git commit -m "Initial commit"
+git push origin main</code></pre>
+  </div>
+
+  <div class="section">
+    <h2>9. Deployment</h2>
+    <p>Use platforms like:</p>
+    <ul>
+      <li><strong>GitHub Pages</strong> (static sites)</li>
+      <li><strong>Netlify</strong></li>
+      <li><strong>Vercel</strong></li>
+      <li><strong>cPanel / Shared Hosting</strong></li>
+    </ul>
+  </div>
+
+  <div class="section download-section">
+    <h2>📄 Download as PDF</h2>
+    <p>Prefer to read offline? Download this as a PDF:</p>
+    <a class="btn" href="files/web_development_basics.pdf" download>📥 Download PDF</a>
+  </div>
+</div>
+
+</body>
+</html>

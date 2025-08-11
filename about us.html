@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>About Us - NORDA INSTITUTE</title>
+    <style>
+        :root {
+            --primary-color: #002b5c;
+            --accent-color: #ff5e62;
+            --overlay-color: rgba(0, 0, 0, 0.7);
+            --text-light: #f2f2f2;
+            --highlight-bg: rgba(1, 76, 140, 0.8);
+            --box-bg: rgba(255, 255, 255, 0.05);
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: var(--text-light);
+            line-height: 1.6;
+            background: linear-gradient(135deg, #001f3f, #003366, #014c8c);
+            background-attachment: fixed;
+        }
+
+        /* Optional background image */
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url('https://images.unsplash.com/photo-1573164574472-cb89e39749b4?ixlib=rb-4.0.3&auto=format&fit=crop&w=1950&q=80');
+            background-size: cover;
+            background-position: center;
+            opacity: 0.1;
+            z-index: -1;
+        }
+
+        .navbar {
+            background-color: var(--primary-color);
+            padding: 12px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+        }
+
+        .navbar a {
+            color: white;
+            padding: 14px 18px;
+            margin: 0 5px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background-color 0.3s, color 0.3s;
+            border-radius: 6px;
+        }
+
+        .navbar a:hover {
+            background-color: var(--accent-color);
+            color: white;
+        }
+
+        .about-container {
+            max-width: 1000px;
+            margin: auto;
+            padding: 60px 20px;
+        }
+
+        h1 {
+            font-size: 42px;
+            text-align: center;
+            margin-bottom: 40px;
+            color: white;
+            text-shadow: 0 2px 6px rgba(0,0,0,0.5);
+        }
+
+        h2 {
+            color: var(--accent-color);
+            margin-top: 50px;
+            font-size: 28px;
+        }
+
+        p, li {
+            font-size: 18px;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 12px;
+        }
+
+        .highlight {
+            background-color: var(--highlight-bg);
+            padding: 30px;
+            border-radius: 12px;
+            margin-top: 50px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+        }
+
+        .highlight h2 {
+            color: #fff;
+        }
+
+        .highlight p {
+            color: #e0e0e0;
+        }
+
+        .info-box {
+            background-color: var(--box-bg);
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 32px;
+            }
+
+            h2 {
+                font-size: 24px;
+            }
+
+            .navbar a {
+                padding: 10px 12px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="navbar">
+        <a href="dashboard.php">HOME</a>
+        <a href="admission.html">ADMISSION</a>
+        <a href="program.php">PROGRAMS</a>
+        <a href="contact us.html">CONTACT US</a>
+        <a href="about us.html">ABOUT US</a>
+        <a href="logout.php">LOGOUT</a>
+    </div>
+
+    <div class="about-container">
+        <h1>About NORDA INSTITUTE</h1>
+
+        <div class="info-box">
+            <p>
+                NORDA INSTITUTE is a premier educational institution dedicated to nurturing talent, inspiring innovation, 
+                and empowering learners for the dynamic challenges of the modern world. Located in Kisumu, Kenya, 
+                we pride ourselves on offering high-quality, industry-relevant programs that prepare our students 
+                for real-world success.
+            </p>
+        </div>
+
+        <h2>Our Mission</h2>
+        <p>
+            To provide accessible, affordable, and excellence-driven education that transforms lives 
+            and builds sustainable futures for individuals and communities alike.
+        </p>
+
+        <h2>Our Vision</h2>
+        <p>
+            To be a leading center of academic excellence in East Africa, known for cultivating leaders, 
+            innovators, and changemakers who shape a better world.
+        </p>
+
+        <h2>Core Values</h2>
+        <ul>
+            <li><strong>Integrity:</strong> We uphold honesty, transparency, and strong moral principles in everything we do.</li>
+            <li><strong>Excellence:</strong> We strive for the highest standards in teaching, learning, and service delivery.</li>
+            <li><strong>Innovation:</strong> We foster creative thinking and embrace new technologies and ideas.</li>
+            <li><strong>Inclusivity:</strong> We welcome diversity and ensure equal opportunities for all.</li>
+            <li><strong>Community:</strong> We believe in collaboration and contributing positively to society.</li>
+        </ul>
+
+        <div class="highlight">
+            <h2>Why Choose NORDA?</h2>
+            <p>
+                Our students enjoy modern learning facilities, a supportive academic environment, experienced faculty, 
+                and strong industry partnerships. Whether you're pursuing a diploma, certificate, or professional development, 
+                NORDA is the right place to grow your future.
+            </p>
+        </div>
+    </div>
+
+</body>
+</html>
